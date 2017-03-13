@@ -1,0 +1,1 @@
+Der Bär. Allseits bekannt. Muss nichts mehr gesagt werden.
